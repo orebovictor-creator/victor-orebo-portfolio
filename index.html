@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Victor Orebo | Portfolio</title>
+  <style>
+    body {
+      min-height: 100vh;
+      margin: 0;
+      display: grid;
+      place-items: center;
+      font-family: Arial, sans-serif;
+      color: #18324a;
+      background: #eaf4f8;
+    }
+
+    main {
+      max-width: 520px;
+      margin: 24px;
+      padding: 48px;
+      text-align: center;
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 12px 30px rgba(24, 50, 74, 0.12);
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: 42px;
+    }
+
+    .profile-photo {
+      width: 150px;
+      height: 150px;
+      margin: 0 auto 24px;
+      display: block;
+      object-fit: cover;
+      border: 5px solid #eaf4f8;
+      border-radius: 50%;
+    }
+
+    h2 {
+      margin: 36px 0 12px;
+      font-size: 24px;
+    }
+
+    p {
+      margin: 0 0 28px;
+      color: #587286;
+      font-size: 18px;
+    }
+
+    section p {
+      margin-bottom: 0;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    ul {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    li {
+      padding: 8px 14px;
+      color: #105d80;
+      background: #eaf4f8;
+      border-radius: 20px;
+      font-weight: bold;
+    }
+
+    .project-card {
+      padding: 20px;
+      text-align: left;
+      background: #f7fbfd;
+      border: 1px solid #dceaf0;
+      border-radius: 12px;
+    }
+
+    .project-card h3 {
+      margin: 0 0 8px;
+    }
+
+    .project-card p {
+      margin: 0 0 16px;
+    }
+
+    a {
+      display: inline-block;
+      padding: 12px 20px;
+      color: white;
+      background: #1677a6;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    a:hover {
+      background: #105d80;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <img class="profile-photo" src="profile.jpg" alt="Portrait of Victor Orebo">
+    <h1>Hi, I'm Victor Orebo</h1>
+    <p>I'm an aspiring data analyst.</p>
+
+    <a href="Victor_Orebo_Resume_Data_Analyst.pdf" target="_blank" rel="noopener">
+      View my CV
+    </a>
+
+    <section>
+      <h2>About Me</h2>
+      <p>
+        I am an aspiring data analyst who enjoys finding insights in data
+        and turning information into clear, useful decisions.
+      </p>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <ul>
+        <li>Excel</li>
+        <li>SQL</li>
+        <li>Python</li>
+        <li>Data Visualization</li>
+        <li>Power BI</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <article class="project-card">
+        <h3>Data Analysis Project</h3>
+        <p>Add a description of a project you have completed or are working on.</p>
+        <a href="#" aria-label="View project details">View Project</a>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
